@@ -1,11 +1,5 @@
 ## Stock Market Fraud Detection Using Deep Neural Networks
 
-## Team Members
-- **Shreenidhi N P**
-- **Shamrrin Baanu S**
-- **Dhanushiya A**
-- **Francis Denisa A**
-
 ## 📌 Project Overview
 
 This project uses a Deep Neural Network (DNN) to detect fraudulent financial transactions.
